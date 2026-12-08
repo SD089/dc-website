@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DC Gartenpflege &amp; Winterdienst</title>
+<meta name="description" content="Gartenpflege, Winterdienst und Hochdruckreinigung in München – zuverlässig, ganzjährig, mit kostenlosem Festpreis-Angebot.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+<div class="wrap">
+<a class="brand" href="#top"><img src="logo.svg" alt="DC Logo"><span>DC Gartenpflege<br>&amp; Winterdienst<small>MÜNCHEN · GANZJÄHRIG</small></span></a>
+<nav aria-label="Hauptmenü"><a href="#leistungen">Leistungen</a><a href="#winter">Winterdienst</a><a href="#ablauf">Ablauf</a><a href="#faq">FAQ</a><a class="btn gold" href="#kontakt">Anfrage stellen</a></nav>
+</div>
+</header>
+
+<style>
+.hero{background:var(--tan);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(116,198,157,.16),transparent 65%);right:-300px;top:-280px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(48px,7vw,96px)}
+.hero h1{color:#fff;font-size:clamp(48px,7.4vw,92px);line-height:.95}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:#CFE3D6;font-size:19px;max-width:34em;margin:22px 0 30px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px}
+.pano{border-radius:28px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);border:1px solid rgba(224,178,79,.4);aspect-ratio:864/1039;max-height:640px;margin-left:auto;background:#BFE3CB}
+.pano img{width:100%;height:100%;object-fit:cover}
+.flake{animation:fall linear infinite}
+@keyframes fall{from{transform:translateY(-30px)}to{transform:translateY(470px)}}
+.facts{border-top:1px solid rgba(255,255,255,.12);position:relative}
+.facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;padding-top:26px;padding-bottom:26px}
+.fact{display:flex;align-items:center;gap:14px;color:#fff;font:800 17px/1.15 var(--hd);text-transform:uppercase;letter-spacing:.06em}
+.fact svg{width:34px;height:34px;flex:none;color:var(--gold)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero" id="top">
+<div class="wrap">
+<div>
+<p class="kick" style="color:var(--mint)">Gartenpflege · Winterdienst · Hochdruckreinigung</p>
+<h1>Sommer.<br>Winter.<br><em>Alles erledigt.</em></h1>
+<p>Rasen, Hecken, Schnee und Glätte, verschmutzte Terrassen: Ich kümmere mich um Ihr Grundstück in München – das ganze Jahr, zuverlässig und zum festen Preis.</p>
+<div class="cta"><a class="btn gold" href="#kontakt">Kostenloses Angebot</a><a class="btn line" href="#leistungen">Leistungen ansehen</a></div>
+</div>
+<div class="pano"><img src="media/hero-sommer-winter.webp" alt="Garten mit Baum: links im Sommer mit gemähtem Rasen und Hecke, rechts im Winter mit Schnee" width="864" height="1039" fetchpriority="high"></div>
+</div>
+<div class="facts"><div class="wrap">
+<div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>Kostenloses Festpreis-Angebot</div>
+<div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg>Privat &amp; Gewerbe</div>
+<div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>München &amp; Umgebung</div>
+</div></div>
+</section>
+
+<style>
+.tiles{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,230px);gap:12px}
+.bt{position:relative;border-radius:18px;overflow:hidden;background:var(--tan);color:#fff;text-decoration:none;display:block;isolation:isolate}
+.bt.big{grid-row:span 2}
+.bt.solid{background:linear-gradient(160deg,var(--tan2),var(--tan))}
+.bt img,.bt video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+.bt::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,46,31,0) 35%,rgba(13,46,31,.88))}
+.bt:hover img,.bt:hover video{transform:scale(1.06)}
+.bi{position:absolute;top:12px;left:12px;width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--tan);display:flex;align-items:center;justify-content:center}
+.bi svg{width:22px;height:22px}
+.bt.solid .bi{width:56px;height:56px;top:16px;left:16px}.bt.solid .bi svg{width:30px;height:30px}
+.bl{position:absolute;left:14px;right:14px;bottom:12px;font:800 clamp(16px,1.45vw,20px)/1.05 var(--hd);hyphens:auto;overflow-wrap:break-word;text-transform:uppercase;letter-spacing:.02em}
+.bl small{display:block;font-size:12px;letter-spacing:.14em;color:var(--gold);margin-bottom:4px}
+.bt.big .bl{font-size:clamp(20px,2vw,26px)}
+@media(max-width:600px){.bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:260px repeat(2,170px)}.bt.big{grid-row:auto;grid-column:span 2}}
+@media(max-width:860px){.tiles{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="ueber">
+<div class="wrap tiles">
+<div class="bento reveal">
+<a class="bt big" href="#winter"><video src="media/winter-nacht.mp4" poster="media/winter-nacht.jpg" autoplay muted loop playsinline aria-hidden="true"></video><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="m9 4 3 3 3-3M9 20l3-3 3 3"/></svg></span><span class="bl"><small>01</small>Winterdienst</span></a>
+<a class="bt" href="#vorher-nachher"><img src="media/rasen-nachher.webp" alt="" loading="lazy"><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg></span><span class="bl"><small>02</small>Rasen &amp; Beete</span></a>
+<a class="bt" href="#leistungen"><img src="media/hochdruck-halb.webp" alt="" loading="lazy"><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16.3c2.2 0 4-1.8 4-4 0-1.2-.6-2.3-1.7-2.9L7 3.5 4.7 9.4C3.6 10 3 11.1 3 12.3c0 2.2 1.8 4 4 4z"/><path d="M14 9h7M14 13h7M14 17h4"/></svg></span><span class="bl"><small>03</small>Hochdruck</span></a>
+<a class="bt" href="#vorher-nachher"><img src="media/hecke-nachher.webp" alt="" loading="lazy"><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></span><span class="bl"><small>04</small>Hecken &amp; Grünschnitt</span></a>
+<a class="bt" href="#vorher-nachher"><img src="media/terrasse-nachher.webp" alt="" loading="lazy"><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 9 4M20 20 15 4M12 6v2M12 11v2M12 16v2"/></svg></span><span class="bl"><small>05</small>Terrassen &amp; Wege</span></a>
+</div>
+<div class="reveal">
+<p class="kick">Ihr Ansprechpartner für draußen</p>
+<h2>Ein Betrieb.<br>Vier Jahreszeiten.</h2>
+<p style="margin-top:20px">Statt drei verschiedene Firmen für Garten, Winterdienst und Reinigung zu suchen, haben Sie bei DC einen festen Ansprechpartner. Ich bin Selman Delic und kümmere mich persönlich um Ihr Grundstück – sauber, pünktlich und so, dass Sie sich um nichts mehr kümmern müssen.</p>
+<p>Sie bekommen vorab ein kostenloses Angebot zum Festpreis. Keine versteckten Kosten, keine Überraschungen auf der Rechnung.</p>
+<a class="btn dark" href="#kontakt" style="margin-top:10px">Jetzt anfragen</a>
+</div>
+</div>
+</section>
+
+<style>
+#leistungen{background:var(--soft)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:44px}
+.card{background:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 40px rgba(13,46,31,.07)}
+.card .top{height:10px}.card h3{hyphens:auto;overflow-wrap:break-word}.card .in{padding:30px;display:flex;flex-direction:column;gap:14px;flex:1}
+.card .ic{width:58px;height:58px;border:1.5px solid var(--tan2);display:flex;align-items:center;justify-content:center}
+.card .ic svg{width:30px;height:30px;color:var(--tan2)}
+.card ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;color:var(--mut);font-size:17px}
+.card li{padding-left:24px;position:relative}.card li::before{content:"";position:absolute;left:0;top:.6em;width:12px;height:2px;background:var(--gold2)}
+.card .go{margin-top:auto;font:800 15px/1 var(--hd);letter-spacing:.1em;text-transform:uppercase;color:var(--tan2);text-decoration:none;display:inline-flex;gap:8px;align-items:center;padding-top:10px}
+</style>
+<section class="band" id="leistungen">
+<div class="wrap">
+<p class="kick reveal">Leistungen</p>
+<h2 class="reveal">Was ich für<br>Sie erledige</h2>
+<div class="svc">
+<article class="card reveal"><div class="top" style="background:var(--mint2)"></div><div class="in">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg></div>
+<h3>Gartenpflege</h3><ul><li>Rasen mähen inklusive Schnittgut</li><li>Hecken &amp; Sträucher schneiden</li><li>Laub entfernen, Unkraut jäten</li><li>Grünschnitt entsorgen</li></ul>
+<a class="go" href="#kontakt" data-svc="Gartenpflege">Anfragen →</a></div></article>
+<article class="card reveal"><div class="top" style="background:#7FB8D6"></div><div class="in">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="m9 4 3 3 3-3M9 20l3-3 3 3"/></svg></div>
+<h3>Winterdienst</h3><ul><li>Schnee räumen auf Gehwegen &amp; Einfahrten</li><li>Streuen bei Glätte</li><li>Hofflächen &amp; Zugänge</li><li>Als Saisonvertrag oder Einzeleinsatz</li></ul>
+<a class="go" href="#kontakt" data-svc="Winterdienst">Anfragen →</a></div></article>
+<article class="card reveal"><img src="media/hochdruck-halb.webp" alt="Pflaster während der Hochdruckreinigung: links verschmutzt, rechts sauber" loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover"><div class="in">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16.3c2.2 0 4-1.8 4-4 0-1.2-.6-2.3-1.7-2.9L7 3.5 4.7 9.4C3.6 10 3 11.1 3 12.3c0 2.2 1.8 4 4 4z"/><path d="M14 9h7M14 13h7M14 17h4"/></svg></div>
+<h3>Hochdruck&shy;reinigung</h3><ul><li>Terrassen &amp; Balkone</li><li>Einfahrten, Wege &amp; Pflaster</li><li>Treppen, Mauern &amp; Zäune</li><li>Abrechnung nach m² oder Stunde</li></ul>
+<a class="go" href="#kontakt" data-svc="Hochdruckreinigung">Anfragen →</a></div></article>
+</div>
+</div>
+</section>
+
+<style>
+.winter{background:var(--tan);color:#fff;position:relative;overflow:hidden}
+.winter::after{content:"";position:absolute;right:-120px;bottom:-160px;width:520px;height:520px;border-radius:50%;border:2px solid rgba(224,178,79,.3)}
+.winter .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;position:relative;z-index:1}
+.winter h2{color:#fff}.winter p{color:#CFE3D6}
+.season{background:rgba(255,255,255,.06);border:1px solid rgba(224,178,79,.45);border-radius:22px;padding:30px;display:grid;gap:14px}
+.season b{font:800 clamp(30px,4vw,44px)/1 var(--hd);color:var(--gold);text-transform:uppercase}
+.season li{color:#E2EFE7}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;border:1px solid rgba(224,178,79,.45);background:#0a2418}
+.vids video:nth-child(2){margin-top:40px}
+.cf{margin-top:18px;border-left:3px solid var(--gold);padding-left:16px}.cf b{font:800 20px/1.1 var(--hd);text-transform:uppercase;color:var(--gold)}.cf p{margin:6px 0 0;font-size:16px}
+@media(max-width:860px){.winter .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band winter" id="winter">
+<div class="wrap">
+<div class="reveal">
+<p class="kick" style="color:var(--mint)">Winterdienst 2026/27</p>
+<h2>Räumpflicht abgeben.<br>Ruhig schlafen.</h2>
+<p style="margin-top:20px">Außerhalb des Mittleren Rings müssen in München die Eigentümer selbst räumen und streuen. Mit einem Saisonvertrag übernehme ich das für Sie – Sie müssen bei Schnee nicht mehr früh raus.</p>
+<div class="season" style="margin:24px 0">
+<b>Saison bis 31. März 2027</b>
+<ul style="margin:0;padding-left:20px;display:grid;gap:6px"><li>Einstieg jederzeit möglich</li><li>Feste Pauschale für die ganze Saison</li><li>Gehwege, Einfahrten, Zugänge</li><li>Auch als Einzeleinsatz buchbar</li></ul>
+</div>
+<a class="btn gold" href="#kontakt" data-svc="Winterdienst">Saisonvertrag anfragen</a>
+</div>
+<div class="reveal">
+<div class="vids">
+<video src="media/winter-nacht.mp4" poster="media/winter-nacht.jpg" autoplay muted loop playsinline aria-label="Video: Schneeräumen mit dem CFORCE 1000 und Räumschild am Abend vor einem Wohnhaus"></video>
+<video src="media/winter-tag.mp4" poster="media/winter-tag.jpg" autoplay muted loop playsinline aria-label="Video: Fahrt über eine geräumte Zufahrt im Schnee"></video>
+</div>
+<div class="cf"><b>Im Einsatz: CFORCE 1000</b><p>Geräumt wird mit einem CFORCE 1000 mit Räumschild. Er ist kräftig genug für lange Zufahrten und gleichzeitig so wendig, dass er auch an kleine Stellen herankommt – schmale Wege, Hauseingänge und enge Einfahrten, wo kein großes Räumfahrzeug hinpasst.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.ba{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:40px}
+.cmp{position:relative;aspect-ratio:4/3;border-radius:20px;overflow:hidden;--p:50%;background:#ddd;box-shadow:0 18px 40px rgba(13,46,31,.15)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .a{clip-path:inset(0 0 0 var(--p))}
+.cmp .tag{position:absolute;top:14px;padding:6px 12px;border-radius:999px;font:800 13px/1 var(--hd);letter-spacing:.12em;text-transform:uppercase;background:rgba(13,46,31,.8);color:#fff;pointer-events:none}
+.cmp .tag.l{left:14px}.cmp .tag.r{right:14px;background:var(--gold);color:var(--tan)}
+.cmp .ln{position:absolute;top:0;bottom:0;left:var(--p);width:3px;background:#fff;transform:translateX(-1.5px);pointer-events:none}
+.cmp .ln i{position:absolute;top:50%;left:50%;width:44px;height:44px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.cmp .ln i::before{content:"‹ ›";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 20px/1 var(--hd);color:var(--tan)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba figcaption{margin-top:12px;font:800 18px/1.1 var(--hd);text-transform:uppercase;color:var(--tan)}
+</style>
+<section class="band" id="vorher-nachher">
+<div class="wrap">
+<p class="kick reveal">Vorher / Nachher</p>
+<h2 class="reveal">Der Unterschied<br>auf einen Blick</h2>
+<div class="ba">
+<figure class="reveal" style="margin:0"><div class="cmp"><img class="b" src="media/rasen-vorher.webp" alt="Garten vorher: hohes, verwildertes Gras" loading="lazy"><img class="a" src="media/rasen-nachher.webp" alt="Garten nachher: frisch gemähter Rasen mit Streifen" loading="lazy"><span class="tag l">Vorher</span><span class="tag r">Nachher</span><div class="ln"><i></i></div><input type="range" min="0" max="100" value="50" aria-label="Vorher-Nachher-Regler Rasen mähen"></div><figcaption>Rasen mähen</figcaption></figure>
+<figure class="reveal" style="margin:0"><div class="cmp"><img class="b" src="media/hecke-vorher.webp" alt="Hecke vorher: zugewachsen, Äste hängen über den Weg" loading="lazy"><img class="a" src="media/hecke-nachher.webp" alt="Hecke nachher: gerade geschnitten, Weg frei" loading="lazy"><span class="tag l">Vorher</span><span class="tag r">Nachher</span><div class="ln"><i></i></div><input type="range" min="0" max="100" value="50" aria-label="Vorher-Nachher-Regler Hecke"></div><figcaption>Hecke schneiden</figcaption></figure>
+<figure class="reveal" style="margin:0"><div class="cmp"><img class="b" src="media/terrasse-vorher.webp" alt="Terrasse vorher: Platten mit Moos und dunklen Belägen" loading="lazy"><img class="a" src="media/terrasse-nachher.webp" alt="Terrasse nachher: saubere, helle Platten" loading="lazy"><span class="tag l">Vorher</span><span class="tag r">Nachher</span><div class="ln"><i></i></div><input type="range" min="0" max="100" value="50" aria-label="Vorher-Nachher-Regler Terrasse"></div><figcaption>Terrasse – Hochdruckreinigung</figcaption></figure>
+</div>
+</div>
+</section>
+
+<style>
+#ablauf{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px;margin-top:44px;counter-reset:s}
+.step{border-top:3px solid var(--tan2);padding-top:22px}
+.step b{display:block;font:800 64px/1 var(--hd);color:var(--gold2);margin-bottom:10px}
+.step h3{margin-bottom:8px}
+</style>
+<section class="band" id="ablauf">
+<div class="wrap">
+<p class="kick reveal">So einfach geht's</p>
+<h2 class="reveal">In vier Schritten<br>zum fertigen Grundstück</h2>
+<div class="steps">
+<div class="step reveal"><b>01</b><h3>Anfrage</h3><p>Formular ausfüllen oder anrufen. Ein paar Fotos helfen, den Aufwand einzuschätzen.</p></div>
+<div class="step reveal"><b>02</b><h3>Angebot</h3><p>Sie bekommen ein kostenloses Angebot zum Festpreis – schriftlich und verständlich.</p></div>
+<div class="step reveal"><b>03</b><h3>Termin</h3><p>Wir legen einen Termin fest. Beim Winterdienst bin ich bei Schnee automatisch da.</p></div>
+<div class="step reveal"><b>04</b><h3>Erledigt</h3><p>Alles wird sauber hinterlassen. Die Rechnung kommt per E-Mail, bezahlt wird per Überweisung.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.area{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:center}
+.map{aspect-ratio:16/10;border-radius:22px;overflow:hidden;background:#E3ECE5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center}
+.map p{max-width:30em;font-size:15px}
+.map iframe{width:100%;height:100%;border:0}
+@media(max-width:860px){.area{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="gebiet">
+<div class="wrap area">
+<div class="reveal"><p class="kick">Einsatzgebiet</p><h2>München<br>&amp; Umgebung</h2><p style="margin-top:18px">Ich arbeite im gesamten Münchner Stadtgebiet und in den angrenzenden Gemeinden. Sie sind sich unsicher, ob Ihr Ort dazugehört? Fragen Sie einfach an.</p></div>
+<div class="map reveal" id="map"><p>Hier wird eine Karte von Google Maps angezeigt. Beim Laden werden Daten an Google übertragen. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p><button class="btn dark" type="button" id="mapLoad">Karte laden</button></div>
+</div>
+</section>
+
+<style>
+#faq{background:var(--soft)}
+.faq{max-width:860px;margin-top:36px;display:grid;gap:12px}
+.faq details{background:#fff;border-radius:16px;padding:0 24px}
+.faq summary{cursor:pointer;list-style:none;padding:20px 0;font:800 20px/1.2 var(--hd);text-transform:uppercase;color:var(--tan);display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";color:var(--gold2);font-size:28px;line-height:.8}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding-bottom:18px}
+</style>
+<section class="band" id="faq">
+<div class="wrap">
+<p class="kick reveal">Häufige Fragen</p>
+<h2 class="reveal">Gut zu wissen</h2>
+<div class="faq">
+<details class="reveal"><summary>Was kostet das?</summary><p>Das hängt von Fläche und Aufwand ab. Sie bekommen vorher ein kostenloses Angebot zum Festpreis – erst wenn Sie zusagen, wird gearbeitet.</p></details>
+<details class="reveal"><summary>Wie funktioniert der Winterdienst-Saisonvertrag?</summary><p>Sie zahlen eine feste Pauschale für die Saison. Bei Schnee und Glätte räume und streue ich die vereinbarten Flächen, ohne dass Sie anrufen müssen.</p></details>
+<details class="reveal"><summary>Muss ich zu Hause sein?</summary><p>Nein. Solange die Flächen frei zugänglich sind, kann ich auch arbeiten, wenn Sie nicht da sind.</p></details>
+<details class="reveal"><summary>Wird Umsatzsteuer berechnet?</summary><p>Nein. Als Kleinunternehmer nach § 19 UStG berechne ich keine Umsatzsteuer – der Angebotspreis ist der Endpreis.</p></details>
+<details class="reveal"><summary>Entsorgen Sie auch den Grünschnitt?</summary><p>Ja, auf Wunsch nehme ich Schnittgut und Laub mit und entsorge es fachgerecht. Das steht dann im Angebot.</p></details>
+</div>
+</div>
+</section>
+
+<style>
+.contact{background:var(--tan);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,72px)}
+.contact h2{color:#fff}.contact p{color:#CFE3D6}
+.contact .info{display:grid;gap:16px;margin-top:26px;font-size:17px}
+.contact .info div{display:flex;gap:12px;align-items:center;color:#fff}.contact .info svg{width:26px;height:26px;color:var(--gold);flex:none}
+form.f{background:#fff;border-radius:24px;padding:clamp(22px,3vw,36px);display:grid;gap:16px;color:var(--ink)}
+.f .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.f label{display:grid;gap:6px;font:800 13px/1.2 var(--hd);letter-spacing:.1em;text-transform:uppercase;color:var(--tan)}
+.f input,.f textarea{font:400 16px/1.5 "Segoe UI",system-ui,sans-serif;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;min-height:48px;width:100%;color:var(--ink);background:#fff}
+.f input:focus,.f textarea:focus{border-color:var(--tan2);outline:none;box-shadow:0 0 0 3px rgba(116,198,157,.35)}
+.f fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+.f legend{font:800 13px/1.2 var(--hd);letter-spacing:.1em;text-transform:uppercase;color:var(--tan);margin-bottom:8px}
+.chip{position:relative}.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1.5px solid var(--line);border-radius:999px;font:700 15px/1 "Segoe UI",system-ui,sans-serif;cursor:pointer;text-transform:none;letter-spacing:0;color:var(--ink)}
+.chip input:checked+span{background:var(--tan2);border-color:var(--tan2);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.f .ok{display:flex;gap:10px;align-items:flex-start;font:400 14px/1.5 "Segoe UI",system-ui,sans-serif;text-transform:none;letter-spacing:0;color:var(--mut)}
+.f .ok input{width:22px;height:22px;min-height:0;padding:0;flex:none;margin-top:1px;accent-color:var(--tan2)}
+.hp{position:absolute;left:-9999px}
+.msg{border-radius:12px;padding:14px 16px;font-size:16px}.msg.good{background:#DCF5E6;color:#14532D}.msg.bad{background:#FDE8E8;color:#7F1D1D}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="kontakt">
+<div class="wrap">
+<div class="reveal">
+<p class="kick" style="color:var(--mint)">Kontakt</p>
+<h2>Kostenloses Angebot anfragen</h2>
+<p style="margin-top:18px">Schreiben Sie mir kurz, worum es geht. Ich melde mich mit einem Festpreis-Angebot bei Ihnen.</p>
+<div class="info">
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>delics089@gmail.com</div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+4915569607871">0155 69607871</a></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>München &amp; Umgebung</div>
+</div>
+</div>
+<form class="f reveal" id="form" novalidate>
+<div class="two"><label>Name*<input name="Name" autocomplete="name" required></label><label>Telefon<input name="Telefon" type="tel" autocomplete="tel"></label></div>
+<div class="two"><label>E-Mail*<input name="E-Mail" type="email" autocomplete="email" required></label><label>PLZ / Ort<input name="Ort" autocomplete="postal-code"></label></div>
+<fieldset><legend>Was soll gemacht werden?</legend>
+<label class="chip"><input type="checkbox" name="Leistung" value="Gartenpflege"><span>Gartenpflege</span></label>
+<label class="chip"><input type="checkbox" name="Leistung" value="Winterdienst"><span>Winterdienst</span></label>
+<label class="chip"><input type="checkbox" name="Leistung" value="Hochdruckreinigung"><span>Hochdruckreinigung</span></label>
+</fieldset>
+<label>Ihre Nachricht*<textarea name="Nachricht" rows="4" required placeholder="z. B. Hecke ca. 20 m, Rasen 200 m², alle zwei Wochen"></textarea></label>
+<input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="ok"><input type="checkbox" id="dsgvo" required><span>Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden.*</span></label>
+<div id="msg" role="status" aria-live="polite"></div>
+<button class="btn gold" type="submit" id="send" style="justify-self:start">Anfrage senden</button>
+</form>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<div class="cols">
+<div><img src="logo.svg" alt="" width="84" height="84" style="margin-bottom:14px"><p>Gartenpflege, Winterdienst und Hochdruckreinigung in München.</p></div>
+<div><h3>Kontakt</h3><p>Selman Delic<br>delics089@gmail.com<br><a href="tel:+4915569607871">0155 69607871</a></p></div>
+<div><h3>Leistungen</h3><p><a href="#leistungen">Gartenpflege</a><br><a href="#winter">Winterdienst</a><br><a href="#leistungen">Hochdruckreinigung</a></p></div>
+</div>
+<div class="base"><span>© 2026 DC Gartenpflege &amp; Winterdienst · Inh. Selman Delic</span><span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="agb.html">AGB</a> · <button type="button" data-cc-open>Cookie-Einstellungen</button></span></div>
+</div>
+</footer>
+
+<a class="fab" href="#kontakt" aria-label="Zum Kontaktformular"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></a>
+
+<div class="cc" id="cc" hidden role="dialog" aria-label="Datenschutz-Einstellungen"><div class="box">
+<h2>Datenschutz-Einstellungen</h2>
+<p>Diese Website speichert nur Ihre Auswahl. Mit Ihrer Zustimmung wird zusätzlich eine Karte von Google Maps geladen; dabei werden Daten an Google (auch in die USA) übertragen. Sie können die Auswahl jederzeit unten unter „Cookie-Einstellungen“ ändern. <a href="datenschutz.html">Datenschutz</a> · <a href="impressum.html">Impressum</a></p>
+<div class="set"><label><input type="checkbox" checked disabled>Notwendig – immer aktiv</label><label><input type="checkbox" id="ccMaps">Externe Medien (Google Maps)</label></div>
+<div class="row"><button class="btn ghost" id="ccNone" type="button">Nur notwendige</button><button class="btn dark" id="ccAll" type="button">Alle akzeptieren</button><button class="btn ghost" id="ccSave" type="button">Auswahl speichern</button></div>
+</div></div>
+
+<script src="cc.js"></script>
+<script>
+{
+const EMAIL='delics089@gmail.com';
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.cmp').forEach(c=>{const r=c.querySelector('input');const set=()=>c.style.setProperty('--p',r.value+'%');r.addEventListener('input',set);set()});
+document.querySelectorAll('[data-svc]').forEach(a=>a.addEventListener('click',()=>{const box=document.querySelector(`#form input[value="${a.dataset.svc}"]`);if(box)box.checked=true}));
+const map=document.getElementById('map');
+function showMap(){if(map.querySelector('iframe'))return;map.innerHTML='';const f=document.createElement('iframe');f.title='Karte Einsatzgebiet München';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.src='https://www.google.com/maps?q=M%C3%BCnchen&z=10&output=embed';map.style.padding='0';map.appendChild(f)}
+document.addEventListener('consent',e=>{if(e.detail&&e.detail.maps)showMap()});
+document.getElementById('mapLoad').addEventListener('click',()=>{const c=(window.dcConsent&&window.dcConsent.read())||{};window.dcConsent?window.dcConsent.save({...c,maps:true}):showMap();showMap()});
+const form=document.getElementById('form'),msg=document.getElementById('msg'),send=document.getElementById('send');
+const say=(t,ok)=>{msg.className='msg '+(ok?'good':'bad');msg.textContent=t};
+form.addEventListener('submit',async ev=>{ev.preventDefault();
+const d=new FormData(form);
+if(!d.get('Name')||!d.get('E-Mail')||!d.get('Nachricht')){say('Bitte Name, E-Mail und Nachricht ausfüllen.',false);return}
+if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.get('E-Mail'))){say('Bitte eine gültige E-Mail-Adresse angeben.',false);return}
+if(!document.getElementById('dsgvo').checked){say('Bitte der Datenschutzerklärung zustimmen.',false);return}
+if(d.get('_honey'))return;
+const body={Name:d.get('Name'),Telefon:d.get('Telefon')||'-',['E-Mail']:d.get('E-Mail'),Ort:d.get('Ort')||'-',Leistung:d.getAll('Leistung').join(', ')||'-',Nachricht:d.get('Nachricht'),_replyto:d.get('E-Mail'),_subject:'Neue Anfrage über die Website – '+d.get('Name'),_template:'table',_captcha:'false',_honey:''};
+send.disabled=true;send.textContent='Wird gesendet …';
+try{const r=await fetch('https://formsubmit.co/ajax/'+EMAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});
+const j=await r.json().catch(()=>({}));
+if(r.ok&&String(j.success)!=='false'){form.reset();say('Danke! Ihre Anfrage ist angekommen. Ich melde mich so schnell wie möglich bei Ihnen.',true)}else throw 0}
+catch(e){say('Das Senden hat leider nicht geklappt. Schreiben Sie mir bitte direkt an '+EMAIL+'.',false)}
+send.disabled=false;send.textContent='Anfrage senden'});
+}
+</script>
+</body>
+</html>
