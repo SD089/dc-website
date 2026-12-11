@@ -322,6 +322,7 @@ const map=document.getElementById('map');
 function showMap(){if(map.querySelector('iframe'))return;map.innerHTML='';const f=document.createElement('iframe');f.title='Karte Einsatzgebiet München';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.src='https://www.google.com/maps?q=M%C3%BCnchen&z=10&output=embed';map.style.padding='0';map.appendChild(f)}
 document.addEventListener('consent',e=>{if(e.detail&&e.detail.maps)showMap()});
 document.getElementById('mapLoad').addEventListener('click',()=>{const c=(window.dcConsent&&window.dcConsent.read())||{};window.dcConsent?window.dcConsent.save({...c,maps:true}):showMap();showMap()});
+const W3F='76f6ec0d-908b-4860-a1e6-ce4848f127d0';
 const form=document.getElementById('form'),msg=document.getElementById('msg'),send=document.getElementById('send');
 const say=(t,ok)=>{msg.className='msg '+(ok?'good':'bad');msg.textContent=t};
 form.addEventListener('submit',async ev=>{ev.preventDefault();
@@ -332,9 +333,9 @@ if(!document.getElementById('dsgvo').checked){say('Bitte der Datenschutzerkläru
 if(d.get('_honey'))return;
 const body={Name:d.get('Name'),Telefon:d.get('Telefon')||'-',['E-Mail']:d.get('E-Mail'),Ort:d.get('Ort')||'-',Leistung:d.getAll('Leistung').join(', ')||'-',Nachricht:d.get('Nachricht'),_replyto:d.get('E-Mail'),_subject:'Neue Anfrage über die Website – '+d.get('Name'),_template:'table',_captcha:'false',_honey:''};
 send.disabled=true;send.textContent='Wird gesendet …';
-try{const r=await fetch('https://formsubmit.co/ajax/'+EMAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});
+try{const ac=new AbortController();setTimeout(()=>ac.abort(),20000);const r=await fetch('https://api.web3forms.com/submit',{method:'POST',signal:ac.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:W3F,subject:body._subject,from_name:'DC Website',Name:body.Name,Telefon:body.Telefon,email:body['E-Mail'],Ort:body.Ort,Leistung:body.Leistung,Nachricht:body.Nachricht})});
 const j=await r.json().catch(()=>({}));
-if(r.ok&&String(j.success)!=='false'){form.reset();say('Danke! Ihre Anfrage ist angekommen. Ich melde mich so schnell wie möglich bei Ihnen.',true)}else throw 0}
+if(r.ok&&j.success===true){form.reset();say('Danke! Ihre Anfrage ist angekommen. Ich melde mich so schnell wie möglich bei Ihnen.',true)}else throw 0}
 catch(e){say('Das Senden hat leider nicht geklappt. Schreiben Sie mir bitte direkt an '+EMAIL+'.',false)}
 send.disabled=false;send.textContent='Anfrage senden'});
 }
